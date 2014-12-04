@@ -1,0 +1,13 @@
+## Goal
+
+Use the same file to describe both the initial server response and the application logic on the client.
+
+## Start
+
+    git clone --branch spa https://github.com/laurilehmijoki/react-server-client-synchronisation.git
+    cd react-server-client-synchronisation
+
+## Tips
+
+* On *server.js*, `require` *PictureApp.js*.
+* Build the server-side response with [React.renderToString](http://facebook.github.io/react/docs/top-level-api.html#react.rendertostring)
