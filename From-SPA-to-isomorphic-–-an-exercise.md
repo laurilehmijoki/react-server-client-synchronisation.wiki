@@ -11,3 +11,4 @@ Use the same file to describe both the initial server response and the applicati
 
 * On *server.js*, `require` *PictureApp.js*.
 * Build the server-side response with [React.renderToString](http://facebook.github.io/react/docs/top-level-api.html#react.rendertostring)
+* Define `initialModel` on the server. It should contain an array with name `pictures` and a string named `query`.
