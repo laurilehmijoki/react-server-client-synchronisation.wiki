@@ -22,6 +22,6 @@ We define the initial state on the server. Expose that state the client like so:
   "window.INITIAL_MODEL = " + JSON.stringify(this.props.initialModel)}} />
 ```
 
-When executing *PictureApp.js* on the browser, pass `window.INITIAL_MODEL` to the `PictureApp`.
+When executing *PictureApp.js* on the browser, pass `window.INITIAL_MODEL` to the `PictureApp` component.
 
 Finally, in `server.js`, use [React.renderToString](http://facebook.github.io/react/docs/top-level-api.html#react.rendertostring) to serve the string presentation of the initial state.
