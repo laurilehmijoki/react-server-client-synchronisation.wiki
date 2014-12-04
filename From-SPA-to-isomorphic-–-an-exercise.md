@@ -9,7 +9,7 @@ Use the same file to describe both the initial server response and the applicati
 
 ## Tips
 
-Start from the assumption that the `PictureApp` component will receive an `initialModel` as a [React property](http://facebook.github.io/react/docs/tutorial.html#component-properties). 
+Start from the assumption that the `PictureApp` has a [React property](http://facebook.github.io/react/docs/tutorial.html#component-properties) called `initialModel`. 
 
 Next, use the `initialModel` property to describe the [initial state](http://facebook.github.io/react/docs/component-specs.html#getinitialstate) of the `PictureApp` component.
 
