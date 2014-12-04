@@ -15,4 +15,13 @@ Next, use the `initialModel` property to describe the [initial state](http://fac
 
 Then refactor `PictureApp` such that it will describe the whole HTML document.
 
+We define the initial state on the server. Expose that state the client like so:
+
+```html
+<script dangerouslySetInnerHTML={{__html:
+  "window.INITIAL_MODEL = " + JSON.stringify(this.props.initialModel)}} />
+```
+
+When executing *PictureApp.js* on the browser, pass `window.INITIAL_MODEL` to the `PictureApp`.
+
 Finally, in `server.js`, use [React.renderToString](http://facebook.github.io/react/docs/top-level-api.html#react.rendertostring) to serve the string presentation of the initial state.
