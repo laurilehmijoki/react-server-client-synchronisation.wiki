@@ -180,3 +180,7 @@ var PictureApp = React.createClass({
 ```
 
 Tallenna tiedosto ja navigoi osoitteeseen <http://localhost:3000>. Voit etsiä kuvia!
+
+### Toteutusvaihe 3 – nopeuta sivulatauksia
+
+Toimeksiantajallamme Krisse Käyttäjällä oli vielä yksi toive: nopeat sivulataukset mobiililaitteilla. Täytämme Krissen toiveen siten, että rakennamme hakutulos-HTML:n palvelimella. Tällöin Krisse voi jakaa SOMEssa linkin <http://krissen-kuvahaku.net/?q=kissa>. Kun Krissen kaveri klikkaa linkkiä, hänen selaimessaan näkyy hakutuloskuvia jo ennen kuin selain on ladannut `bundle.js`-tiedostoa. Hitailla mobiilityhteyksillä tämä parantaa Krissen kaverien käyttäjäkokemusta merkittävästi.
