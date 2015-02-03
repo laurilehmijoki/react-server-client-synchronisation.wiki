@@ -108,7 +108,7 @@ var PictureApp = React.createClass({
 })
 ```
 
-Yllä määrittelemme alkutilan sovelluksellemme. Määritelmämme mukaan sovelluksella on `pictureUrls`-tila, joka on aluksi `[]`, eli tyhjä. 
+Yllä määrittelemme alkutilan sovelluksellemme. Määritelmämme mukaan sovelluksella on `pictureUrls`-tila, joka on aluksi `[]` eli tyhjä. 
 
 Seuraavaksi laajenna `render`-funktiota siten, että se sisältää `<form>`-elementin ja kuvien esityslogiikan:
 
