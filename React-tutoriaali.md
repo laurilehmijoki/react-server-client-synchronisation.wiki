@@ -93,7 +93,7 @@ Nyt sivu <http://localhost:3000> sisältää tyhjän hakukentän. Ensimmäinen v
 
 ### Toteutusvaihe 2 – näytä kuvia käyttäjälle
 
-Seuraavaksi toteutamme itse kuvahaun. Laajennamme `PictureApp`-sovellustamme seuraavasti: kun käyttäjä syöttää tekstin ja painaa rivinvaihtonäppäintä, haemme Googlelta listan kuvia näytämme ne käyttäjälle.
+Seuraavaksi toteutamme itse kuvahaun. Laajennamme `PictureApp`-sovellustamme seuraavasti: kun käyttäjä syöttää tekstin ja painaa rivinvaihtonäppäintä, haemme Googlelta listan kuvia. Sitten näytämme kuvat käyttäjälle.
 
 Aloita laajentaminen määrittelemällä `getInitialState`-funktio:
 
