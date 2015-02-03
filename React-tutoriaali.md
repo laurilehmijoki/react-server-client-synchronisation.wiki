@@ -64,7 +64,7 @@ app.get('/', function(req, res, next) {
 })
 ```
 
-Yllä oleva koodi määrittelee HTTP-vastauksen resurssille `/`. Nyt se palauttaa selaimelle tyhjän sivun. Korvaa se seuraavalla koodilla:
+Yllä oleva koodi määrittelee HTTP-vastauksen hakukoneemme etusivulle. Nyt se palauttaa selaimelle tyhjän sivun. Korvaa se seuraavalla koodilla:
 
 ```js
 app.get('/', function(req, res, next) {
@@ -79,4 +79,12 @@ app.get('/', function(req, res, next) {
     </html>\
   ')
 })
+```
+
+Nyt selain lataa luomamme `bundle.js`-tiedoston sekä yksinkertaisen CSS-tiedoston `style.css`. Jos nyt lataat sivun <http://localhost:3000> et kuitenkaan näe ruudulla mitään. Tämä johtuu siitä, että emme ole käynnistäneet `bundle.js`-tiedostossa asuvaa `PictureApp`-sovellustamme. Korjaa asia lisäämällä seuraava koodirivi tiedostoon `PictureApp.js`:
+
+```js
+window.onload = function() {
+  React.render(<PictureApp/>, document.getElementById('app'))
+}
 ```
