@@ -136,6 +136,7 @@ var PictureApp = React.createClass({
 
 Ensimmäiseksi muuta rivi `<form>` riviksi `<form onSubmit={this.searchPictures}>`. Seuraavaksi määrittele `searchPictures`-metodi:
 
+```js
 var PictureApp = React.createClass({
   // muuta koodia...
   searchPictures: function(event) {
@@ -143,3 +144,4 @@ var PictureApp = React.createClass({
   },
   // muuta koodia...
 })
+```
