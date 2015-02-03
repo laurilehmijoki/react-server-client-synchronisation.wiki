@@ -158,3 +158,23 @@ var PictureApp = React.createClass({
 ```
 
 Kutsu `event.preventDefault()` estää selainta tekemästä oletustoimintoa. Oletustoiminto on form+submit-tapauksessa selaimen ohjaaminen HTTP-resurssiin `POST`. Koska kirjoitamme dynaamista hakukonesovellusta, emme halua tällaista HTTP POST -ohjausta.
+
+Olemme jo pitkällä. Ainoastaan kuvien hakeminen palvelimelta puuttuu. Toteuta haku laajentamalla äsken lisäämääsi `searchPictures`-metodia:
+
+```js
+var PictureApp = React.createClass({
+  // muuta koodia...
+  searchPictures: function(event) {
+    event.preventDefault()
+    var $ = require('jquery')
+    $.getJSON('/api/pictures?q=' + this.refs.searchInput.getDOMNode().value).done(
+      function(searchResults) {
+        this.setState({
+          pictureUrls: searchResults.responseData.results.map((result) => result.tbUrl)
+        })
+      }.bind(this)
+    )
+  },
+  // muuta koodia...
+})
+```
