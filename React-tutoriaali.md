@@ -28,7 +28,20 @@ Seuraavaksi käynnistä Node.js-palvelin:
     cd react-tutorial
     npm start
 
+Lopuksi avaa `react-tutorial`-hakemisto suosikkieditorissasi. Nyt voimme aloittaa itse toteutuksen.
 
 ### Toteutusvaihe 1 – tekstikenttä
 
+Avaa tiedosto `PictureApp.js` ja lisää sinne uusi React-komponentti:
 
+```js
+var React = require('react')
+
+var PictureApp = React.createClass({
+  render: function() {
+    return (
+      <input type="text" placeholder="Hae kuvia internetistä"/>
+    )
+  }
+})
+```
