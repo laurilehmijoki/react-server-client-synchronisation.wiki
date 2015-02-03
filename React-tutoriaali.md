@@ -266,3 +266,5 @@ if (inBrowser) {
   }
 }
 ```
+
+Node.js-ympäristössä ei ole `window`-arvoa, sillä se on selaimen ominaisuus. Tästä syystä yllä oleva `if (inBrowser)`-ehto on välttämätön.
