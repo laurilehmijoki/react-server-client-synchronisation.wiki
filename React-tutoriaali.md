@@ -134,7 +134,18 @@ var PictureApp = React.createClass({
 
 `<form>`-elementti on kätevä, koska sen avulla voimme helposti määritellä kuuntelijan rivinvaihtopainallusta varten. Määrittele rivinvaihtokuuntelija näin:
 
-Ensimmäiseksi muuta rivi `<form>` riviksi `<form onSubmit={this.searchPictures}>`. Seuraavaksi määrittele `searchPictures`-metodi:
+Ensimmäiseksi muuta rivi `<form>` riviksi `<form onSubmit={this.searchPictures}>`. 
+
+```js
+var PictureApp = React.createClass({
+  render: function() {
+    return (
+      <form onSubmit={this.searchPictures}>  
+  // muuta koodia...
+})
+```
+
+Seuraavaksi määrittele `searchPictures`-metodi:
 
 ```js
 var PictureApp = React.createClass({
@@ -142,9 +153,8 @@ var PictureApp = React.createClass({
   searchPictures: function(event) {
     event.preventDefault()   
   },
-  render: function() {
-    return (
-      <form onSubmit={this.searchPictures}>  
   // muuta koodia...
 })
 ```
+
+Kutsu `event.preventDefault()` estää selainta tekemästä oletustoimintoa. Oletustoiminto on form+submit-tapauksessa selaimen ohjaaminen HTTP-resurssiin `POST`. Koska kirjoitamme dynaamista hakukonesovellusta, emme halua tällaista HTTP POST -ohjausta. Tästä syystä käytämme `preventDefault`-toimintoa.
