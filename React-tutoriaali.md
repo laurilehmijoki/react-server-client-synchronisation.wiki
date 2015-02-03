@@ -157,4 +157,4 @@ var PictureApp = React.createClass({
 })
 ```
 
-Kutsu `event.preventDefault()` estää selainta tekemästä oletustoimintoa. Oletustoiminto on form+submit-tapauksessa selaimen ohjaaminen HTTP-resurssiin `POST`. Koska kirjoitamme dynaamista hakukonesovellusta, emme halua tällaista HTTP POST -ohjausta. Tästä syystä käytämme `preventDefault`-toimintoa.
+Kutsu `event.preventDefault()` estää selainta tekemästä oletustoimintoa. Oletustoiminto on form+submit-tapauksessa selaimen ohjaaminen HTTP-resurssiin `POST`. Koska kirjoitamme dynaamista hakukonesovellusta, emme halua tällaista HTTP POST -ohjausta.
