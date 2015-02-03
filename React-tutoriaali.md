@@ -109,3 +109,29 @@ var PictureApp = React.createClass({
 ```
 
 Yllä määrittelemme alkutilan sovelluksellemme. Määritelmämme mukaan sovelluksella on `pictureUrls`-tila, joka on aluksi `[]`, eli tyhjä. 
+
+Seuraavaksi laajenna `render`-funktiota siten, että se sisältää `<form>`-elementin ja kuvien esityslogiikan:
+
+```js
+var PictureApp = React.createClass({
+  getInitialState: function() {
+    return {
+      pictureUrls: []
+    }
+  },
+  render: function() {
+    return (
+      <form>
+        <input ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
+        {
+          this.state.pictureUrls.map((pictureUrl, key) =>
+            <div key={key} className="result">
+              <img src={pictureUrl}/>
+            </div>
+          )
+        }
+      </form>
+    )
+  }
+})
+```
