@@ -268,3 +268,38 @@ if (inBrowser) {
 ```
 
 Node.js-ympäristössä ei ole `window`-arvoa, sillä se on selaimen ominaisuus. Tästä syystä yllä oleva `if (inBrowser)`-ehto on välttämätön.
+
+Lopuksi rakenna ensimmäinen hakutulossivu `server.js`-tiedostossa. Tee se korvaamalla kohta
+
+```js
+app.get('/', function(req, res, next) {
+  // koodia...
+})
+```
+
+koodilla
+
+```js
+var PictureApp = React.createFactory(require('../client/PictureApp.js'))
+
+app.get('/', function(req, res, next) {
+  var query = req.query.q
+  function render(pictures) {
+    var initialModel = {
+      searchQuery: query,
+      pictureUrls: pictures
+    }
+    res.send(React.renderToString(PictureApp({initialModel: initialModel})))
+  }
+  if (query) {
+    request(picturesUrl(req.query.q), function(err, res, body) {
+      var pictureUrls = JSON.parse(body).responseData.results.map(function(result) {
+        return result.tbUrl
+      })
+      render(JSON.parse(body).responseData.results)
+    })
+  } else {
+    render([])
+  }
+})
+```
