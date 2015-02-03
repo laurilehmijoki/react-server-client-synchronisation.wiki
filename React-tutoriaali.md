@@ -142,6 +142,9 @@ var PictureApp = React.createClass({
   searchPictures: function(event) {
     event.preventDefault()   
   },
+  render: function() {
+    return (
+      <form onSubmit={this.searchPictures}>  
   // muuta koodia...
 })
 ```
