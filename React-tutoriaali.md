@@ -107,3 +107,5 @@ var PictureApp = React.createClass({
   // muuta koodia...
 })
 ```
+
+Yllä määrittelemme alkutilan sovelluksellemme. Määritelmämme mukaan sovelluksella on `pictureUrls`-tila, joka on aluksi `[]`, eli tyhjä. 
