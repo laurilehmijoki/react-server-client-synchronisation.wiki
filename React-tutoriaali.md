@@ -131,3 +131,15 @@ var PictureApp = React.createClass({
   }
 })
 ```
+
+`<form>`-elementti on kätevä, koska sen avulla voimme helposti määritellä kuuntelijan rivinvaihtopainallusta varten. Määrittele rivinvaihtokuuntelija näin:
+
+Ensimmäiseksi muuta rivi `<form>` riviksi `<form onSubmit={this.searchPictures}>`. Seuraavaksi määrittele `searchPictures`-metodi:
+
+var PictureApp = React.createClass({
+  // muuta koodia...
+  searchPictures: function(event) {
+    event.preventDefault()   
+  },
+  // muuta koodia...
+})
