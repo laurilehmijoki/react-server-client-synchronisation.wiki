@@ -303,3 +303,5 @@ app.get('/', function(req, res, next) {
   }
 })
 ```
+
+Yllä käytämme `React.renderToString`-funktiota, joka tekee HTML-merkkijonon `PictureApp`-sovelluksesta tilassa `initialModel`. Yllä olemme määritelleet arvon `initialModel` siten, että `searchQuery` saa arvon `q` URLista `http://localhost:3000/?q=HAKUSANA`. Arvo `pictureUrls` puolestaan määrittyy Google-kuvahakutuloksen perusteella.
