@@ -178,3 +178,5 @@ var PictureApp = React.createClass({
   // muuta koodia...
 })
 ```
+
+Tallenna tiedosto ja navigoi osoitteeseen <http://localhost:3000>. Voit etsiä kuvia!
