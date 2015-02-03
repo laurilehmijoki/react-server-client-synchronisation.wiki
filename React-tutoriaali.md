@@ -198,6 +198,16 @@ var PictureApp = React.createClass({
     }
   },
   // muuta koodia...
+})
 ```
 
-Yllä luomme käsitteen `initialModel`, jolla kuvaamme sovelluksen ensimmäistä tilaa. 
+Yllä luomme käsitteen `initialModel`, jolla kuvaamme sovelluksen ensimmäistä tilaa.
+
+Muuta `render`-funktiota siten, että se näyttää alkutilan hakusyötteen:
+
+```js
+<input ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
+  |
+  v
+<input defaultValue={this.state.initialSearchQuery} ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
+```
