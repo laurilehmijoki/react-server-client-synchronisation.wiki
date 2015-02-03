@@ -319,4 +319,4 @@ var PictureApp = React.createClass({
 })
 ```
 
-Hyvä! Sovelluksemme on valmis ja pyörii osoitteessa <http://localhost:3000>.
+Hyvä! Hakukoneemme on valmis ja pyörii osoitteessa <http://localhost:3000>.
