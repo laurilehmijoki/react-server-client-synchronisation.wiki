@@ -81,10 +81,12 @@ app.get('/', function(req, res, next) {
 })
 ```
 
-Nyt selain lataa luomamme `bundle.js`-tiedoston sekä yksinkertaisen CSS-tiedoston `style.css`. Jos nyt lataat sivun <http://localhost:3000> et kuitenkaan näe ruudulla mitään. Tämä johtuu siitä, että emme ole käynnistäneet `bundle.js`-tiedostossa asuvaa `PictureApp`-sovellustamme. Korjaa asia lisäämällä seuraava koodirivi tiedostoon `PictureApp.js`:
+Nyt selain lataa luomamme `bundle.js`-tiedoston sekä yksinkertaisen CSS-tiedoston `style.css`. Jos nyt lataat sivun <http://localhost:3000> et näe ruudulla mitään. Tämä johtuu siitä, että emme ole käynnistäneet `bundle.js`-tiedostossa asuvaa `PictureApp`-sovellustamme. Korjaa asia lisäämällä seuraava koodirivi tiedostoon `PictureApp.js`:
 
 ```js
 window.onload = function() {
   React.render(<PictureApp/>, document.getElementById('app'))
 }
 ```
+
+Nyt sivu <http://localhost:3000> sisältää tyhjän hakukentän. Ensimmäinen vaiheemme on valmis!
