@@ -211,3 +211,58 @@ Muuta `render`-funktiota siten, että se näyttää alkutilan hakusyötteen:
   v
 <input defaultValue={this.state.initialSearchQuery} ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
 ```
+
+Seuraavaksi laajennamme `PictureApp`-sovellusta siten, että voimme käyttää sitä myös Node.js-palvelimellamme.
+
+Ensimmäisenä, määrittele koko HTML-dokumentti `PictureApp`-komponentissa:
+
+```js
+var PictureApp = React.createClass({
+  // muuta koodia...
+  render: function() {
+    return (
+      <html>
+        <head>
+          <title>Search pictures</title>
+          <script async="true" src="/bundle.js"/>
+          <script dangerouslySetInnerHTML={{__html:
+            "window.INITIAL_MODEL = " + JSON.stringify(this.props.initialModel)}} />
+          <link href="/style.css" rel="stylesheet"/>
+        </head>
+        <body>
+          <form onSubmit={this.searchPictures}>
+            <input defaultValue={this.state.initialSearchQuery} ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
+            {
+              this.state.pictureUrls.map((pictureUrl, key) =>
+                <div key={key} className="result">
+                  <img src={pictureUrl}/>
+                </div>
+              )
+            }
+          </form>
+        </body>
+      </html>
+    )
+  }
+})
+```
+
+Toiseksi, rakenna `PictureApp`-tiedostoon tuki palvelinpään käytölle. Tee se korvaamalla koodi
+
+```js
+window.onload = function() {
+  React.render(<PictureApp/>, document.getElementById('app'))
+}
+```
+
+koodilla
+
+```js
+var inBrowser = typeof window != 'undefined'
+
+if (inBrowser) {
+  window.onload = function() {
+    React.render(<PictureApp initialModel={window.INITIAL_MODEL}/>, document)
+  }
+}
+```
