@@ -15,5 +15,17 @@ Tehtävä: Krisse Käyttäjä pyytää sinulta verkkopalvelua, jonka avulla voi 
 
 Selvä homma, let's do this!!
 
+### Ennen toteutusta: alusta koodiprojekti
+
+Aloita hakemalla projektipohja:
+
+    git clone --branch react-tutorial git@github.com:laurilehmijoki/react-server-client-synchronisation.git
+
+Sitten käynnistä Node.js-palvelin:
+
+    npm start
+
+
 ### Toteutusvaihe 1 – tekstikenttä
+
 
