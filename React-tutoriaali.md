@@ -81,7 +81,7 @@ app.get('/', function(req, res, next) {
 })
 ```
 
-Nyt selain lataa luomamme `bundle.js`-tiedoston sekä yksinkertaisen CSS-tiedoston `style.css`. Jos nyt lataat sivun <http://localhost:3000> et näe ruudulla mitään. Tämä johtuu siitä, että emme ole käynnistäneet `bundle.js`-tiedostossa asuvaa `PictureApp`-sovellustamme. Korjaa asia lisäämällä seuraava koodirivi tiedostoon `PictureApp.js`:
+Nyt selain lataa luomamme `bundle.js`-tiedoston sekä yksinkertaisen CSS-tiedoston `style.css`. Jos nyt avaat sivun <http://localhost:3000> et kuitenkaan näe ruudulla mitään. Tämä johtuu siitä, että emme ole käynnistäneet `bundle.js`-tiedostossa asuvaa `PictureApp`-sovellustamme. Korjaa asia lisäämällä seuraava koodirivi tiedostoon `PictureApp.js`:
 
 ```js
 window.onload = function() {
@@ -90,3 +90,8 @@ window.onload = function() {
 ```
 
 Nyt sivu <http://localhost:3000> sisältää tyhjän hakukentän. Ensimmäinen vaiheemme on valmis!
+
+### Toteutusvaihe 2 – näytä kuvia käyttäjälle
+
+Seuraavaksi toteutamme itse kuvahaun. Laajennamme `PictureApp`-sovellustamme seuraavasti: kun käyttäjä syöttää tekstin ja painaa rivinvaihtonäppäintä, haemme Googlelta listan kuvia näytämme ne käyttäjälle.
+
