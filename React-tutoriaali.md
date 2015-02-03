@@ -19,7 +19,7 @@ Selvä homma, let's do this!!
 
 Aloita hakemalla projektipohja:
 
-    git clone --branch react-tutorial git@github.com:laurilehmijoki/react-server-client-synchronisation.git react-tutorial
+    git clone --branch react-tutorial-starting-point git@github.com:laurilehmijoki/react-server-client-synchronisation.git react-tutorial
 
 Koodipohja sisältää työkaluja, joiden avulla pääset nopeasti vauhtiin.
 
