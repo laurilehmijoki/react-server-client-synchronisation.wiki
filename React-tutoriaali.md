@@ -114,11 +114,7 @@ Seuraavaksi laajenna `render`-funktiota siten, että se sisältää `<form>`-ele
 
 ```js
 var PictureApp = React.createClass({
-  getInitialState: function() {
-    return {
-      pictureUrls: []
-    }
-  },
+  // muuta koodia...
   render: function() {
     return (
       <form>
