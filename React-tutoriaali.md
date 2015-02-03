@@ -44,4 +44,14 @@ var PictureApp = React.createClass({
     )
   }
 })
+
+module.exports = PictureApp
 ```
+
+Kun tallennat tiedoston, ilmestyy konsoliin uusi rivi:
+
+    1559059 bytes written to assets/bundle.js (0.37 seconds)
+
+Yllä olevan rivin tuotti watchify, joka on Browserifyn automaattinen käännöstyökalu. Tiedosto `bundle.js` puolestaan sisältää koko `PictureApp.js`-sovelluksemme. Emme kuitenkaan vielä pysty toimittamaan sitä käyttäjälle, sillä sovelluksemme osoitteessa <http://localhost:3000> sisältää pelkän tyhjän sivun.
+
+Seuraavaksi korvaamme tyhjän sivun `bundle.js`-sovelluksellamme.
