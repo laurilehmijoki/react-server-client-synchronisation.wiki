@@ -55,3 +55,28 @@ Kun tallennat tiedoston, ilmestyy konsoliin uusi rivi:
 Yllä olevan rivin tuotti watchify. Watchify on Browserify-paketointiohjelman automaattinen käännöstyökalu. Tiedosto `bundle.js` puolestaan sisältää koko `PictureApp.js`-sovelluksemme. Emme kuitenkaan vielä pysty toimittamaan sitä käyttäjälle, sillä sovelluksemme osoitteessa <http://localhost:3000> sisältää pelkän tyhjän sivun.
 
 Seuraavaksi korvaamme tyhjän sivun `bundle.js`-sovelluksellamme.
+
+Tiedostossa `server.js` on seuraava kohta:
+
+```js
+app.get('/', function(req, res, next) {
+  res.send('Ok')
+})
+```
+
+Yllä oleva koodi määrittelee HTTP-vastauksen resurssille `/`. Nyt se palauttaa selaimelle tyhjän sivun. Korvaa se seuraavalla koodilla:
+
+```js
+app.get('/', function(req, res, next) {
+  res.send('\
+    <html>\
+      <head>\
+        <title>Search pictures</title>\
+        <script async="true" src="/bundle.js"></script>\
+        <link href="/style.css" rel="stylesheet"/>\
+      </head>\
+      <body id="app"></body>\
+    </html>\
+  ')
+})
+```
