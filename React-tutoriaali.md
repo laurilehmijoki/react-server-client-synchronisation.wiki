@@ -19,12 +19,13 @@ Selvä homma, let's do this!!
 
 Aloita hakemalla projektipohja:
 
-    git clone --branch react-tutorial git@github.com:laurilehmijoki/react-server-client-synchronisation.git
+    git clone --branch react-tutorial git@github.com:laurilehmijoki/react-server-client-synchronisation.git react-tutorial
 
 Koodipohja sisältää työkaluja, joiden avulla pääset nopeasti vauhtiin.
 
 Seuraavaksi käynnistä Node.js-palvelin:
 
+    cd react-tutorial
     npm start
 
 
