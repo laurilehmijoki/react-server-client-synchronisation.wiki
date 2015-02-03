@@ -95,3 +95,15 @@ Nyt sivu <http://localhost:3000> sisältää tyhjän hakukentän. Ensimmäinen v
 
 Seuraavaksi toteutamme itse kuvahaun. Laajennamme `PictureApp`-sovellustamme seuraavasti: kun käyttäjä syöttää tekstin ja painaa rivinvaihtonäppäintä, haemme Googlelta listan kuvia näytämme ne käyttäjälle.
 
+Aloita laajentaminen määrittelemällä `getInitialState`-funktio:
+
+```js
+var PictureApp = React.createClass({
+  getInitialState: function() {
+    return {
+      pictureUrls: []
+    }
+  },
+  // muuta koodia...
+})
+```
