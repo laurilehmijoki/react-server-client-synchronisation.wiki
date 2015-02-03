@@ -296,7 +296,7 @@ app.get('/', function(req, res, next) {
       var pictureUrls = JSON.parse(body).responseData.results.map(function(result) {
         return result.tbUrl
       })
-      render(JSON.parse(body).responseData.results)
+      render(pictureUrls)
     })
   } else {
     render([])
