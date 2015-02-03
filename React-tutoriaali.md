@@ -320,9 +320,3 @@ var PictureApp = React.createClass({
 ```
 
 Hyvä! Sovelluksemme on valmis ja pyörii osoitteessa <http://localhost:3000>.
-
-Olemme kirjoittaneet Hakukoneen. Kerrataan vielä tekemämme hakukoneemme ominaisuudet:
-
-1. hakukoneessa on tekstikenttä, johon käyttäjä voi kirjoittaa
-2. hakukone näyttää käyttäjälle joukon kuvia, jotka vastaavat tekstikentässä olevaa syötettä
-3. hakukone on toimii nopeasti hitailla mobiiliyhteyksillä
