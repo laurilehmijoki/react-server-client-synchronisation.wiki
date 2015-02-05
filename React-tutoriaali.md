@@ -203,12 +203,13 @@ var PictureApp = React.createClass({
 
 Yllä luomme käsitteen `initialModel`, jolla kuvaamme sovelluksen ensimmäistä tilaa.
 
-Muuta `render`-funktiota siten, että se näyttää alkutilan hakusyötteen:
+Muuta `render`-funktiota siten, että se näyttää alkutilan hakusyötteen. Korvaa koodi
 
 ```js
 <input ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
-  |
-  v
+```
+koodilla
+```js
 <input defaultValue={this.state.initialSearchQuery} ref="searchInput" type="text" placeholder="Hae kuvia internetistä"/>
 ```
 
@@ -254,9 +255,7 @@ window.onload = function() {
   React.render(<PictureApp/>, document.getElementById('app'))
 }
 ```
-
 koodilla
-
 ```js
 var inBrowser = typeof window != 'undefined'
 
@@ -276,9 +275,7 @@ app.get('/', function(req, res, next) {
   // koodia...
 })
 ```
-
 koodilla
-
 ```js
 var PictureApp = React.createFactory(require('../client/PictureApp.js'))
 
